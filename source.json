@@ -3,7 +3,7 @@
   "identifier": "com.sevexs.iossource",
   "subtitle": "个人 iOS 应用分发",
   "description": "欢迎使用 Sevexs 软件源！应用将陆续添加。仅收录本人开发或获得授权分发的应用。",
-  "iconURL": "https://sevexs.github.io/ios-source/icons/source.png?v=2",
+  "iconURL": "https://sevexs.github.io/ios-source/icons/icon.png",
   "website": "https://github.com/sevexs/ios-source",
   "sourceURL": "https://sevexs.github.io/ios-source/source.json",
   "tintColor": "#0A84FF",
