@@ -8,9 +8,35 @@
   "sourceURL": "https://sevexs.github.io/ios-source/source.json",
   "tintColor": "#0A84FF",
   "featuredApps": [
-    "com.hangying.player"
+    "com.hangying.player",
+    "com.simplycode.PostBox"
   ],
   "apps": [
+    {
+      "name": "PostBox",
+      "bundleIdentifier": "com.simplycode.PostBox",
+      "developerName": "PostBox Team",
+      "subtitle": "越狱源浏览器 · deb 下载器",
+      "localizedDescription": "在非越狱设备上浏览 Cydia / Sileo 越狱源，查看插件详情并下载 deb 安装包，也可提取主题。\n\n适用于需要在签名工具中获取插件、给 ipa 注入增强功能的场景。\n\n注意：本项目官方已于 2023 年停止维护（GPL-3.0 开源），在较新的 iOS 版本上可能存在兼容性问题。原包签名已过期，安装时需用你自己的证书重签。",
+      "iconURL": "https://sevexs.github.io/ios-source/icons/postbox.png",
+      "tintColor": "#5E5CE6",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "0.8.1",
+          "date": "2026-12-10T08:06:00Z",
+          "localizedDescription": "Beta 8.1：新增简繁中文支持、新图标、若干问题修复。",
+          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/postbox-0.8.1/PostBox-0.8.1.ipa",
+          "size": 8499905,
+          "minOSVersion": "13.0",
+          "screenshots": []
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
     {
       "name": "航映",
       "bundleIdentifier": "com.hangying.player",
