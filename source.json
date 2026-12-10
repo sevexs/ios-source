@@ -1,10 +1,41 @@
 {
   "name": "Sevexs 软件源",
   "identifier": "com.sevexs.iossource",
+  "subtitle": "个人 iOS 应用分发",
+  "description": "欢迎使用 Sevexs 软件源！应用将陆续添加。仅收录本人开发或获得授权分发的应用。",
+  "iconURL": "https://sevexs.github.io/ios-source/icons/source.png",
+  "website": "https://github.com/sevexs/ios-source",
   "sourceURL": "https://sevexs.github.io/ios-source/source.json",
-  "sourceicon": "https://github.com/sevexs.png",
-  "message": "欢迎使用 Sevexs 软件源！目前正在搭建，应用将陆续添加。仅收录自己开发或获得授权分发的应用。",
-  "payURL": "",
-  "unlockURL": "",
-  "apps": []
+  "tintColor": "#0A84FF",
+  "featuredApps": [
+    "com.hangying.player"
+  ],
+  "apps": [
+    {
+      "name": "航映",
+      "bundleIdentifier": "com.hangying.player",
+      "developerName": "Sevexs",
+      "subtitle": "视频播放器",
+      "localizedDescription": "航映是一款本地视频播放器，基于 FSPlayer 播放内核，支持 iPhone 与 iPad。\n\n本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签。",
+      "iconURL": "https://sevexs.github.io/ios-source/icons/hangying.png",
+      "tintColor": "#0A84FF",
+      "category": "Entertainment",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-12-10T06:57:00Z",
+          "localizedDescription": "首个版本",
+          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.2.2/HangYing-1.2.2.ipa",
+          "size": 15134647,
+          "minOSVersion": "15.0",
+          "screenshots": []
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
 }
