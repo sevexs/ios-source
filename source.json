@@ -48,6 +48,15 @@
       "category": "Entertainment",
       "versions": [
         {
+          "version": "1.2.3",
+          "date": "2026-12-11T06:42:00Z",
+          "localizedDescription": "版本更新至 1.2.3（build 16）。",
+          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.2.3/HangYing-1.2.3.ipa",
+          "size": 15182711,
+          "minOSVersion": "15.0",
+          "screenshots": []
+        },
+        {
           "version": "1.2.2",
           "date": "2026-12-10T06:57:00Z",
           "localizedDescription": "首个版本",
