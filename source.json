@@ -9,7 +9,8 @@
   "tintColor": "#0A84FF",
   "featuredApps": [
     "com.hangying.player",
-    "com.simplycode.PostBox"
+    "com.simplycode.PostBox",
+    "com.hobson.huilife"
   ],
   "apps": [
     {
@@ -62,6 +63,31 @@
           "localizedDescription": "首个版本",
           "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.2.2/HangYing-1.2.2.ipa",
           "size": 15134647,
+          "minOSVersion": "15.0",
+          "screenshots": []
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "慧生活",
+      "bundleIdentifier": "com.hobson.huilife",
+      "developerName": "Sevexs",
+      "subtitle": "校园生活服务",
+      "localizedDescription": "慧生活是一款校园生活服务应用：可查看考试安排并一键加入日历，办理请销假、活动签到等。定位权限仅在你打开相关页面时调用一次。\n\n本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签。",
+      "iconURL": "https://sevexs.github.io/ios-source/icons/huilife.png",
+      "tintColor": "#2AAE67",
+      "category": "Education",
+      "versions": [
+        {
+          "version": "1.2.6",
+          "date": "2026-12-13T18:37:00Z",
+          "localizedDescription": "首个版本（build 11）。",
+          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.2.6/HuiLife-1.2.6.ipa",
+          "size": 1573745,
           "minOSVersion": "15.0",
           "screenshots": []
         }
