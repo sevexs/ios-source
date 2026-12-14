@@ -83,6 +83,15 @@
       "category": "Education",
       "versions": [
         {
+          "version": "1.2.7",
+          "date": "2026-12-14T13:23:00Z",
+          "localizedDescription": "版本更新至 1.2.7（build 12）。",
+          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.2.7/HuiLife-1.2.7.ipa",
+          "size": 1389451,
+          "minOSVersion": "15.0",
+          "screenshots": []
+        },
+        {
           "version": "1.2.6",
           "date": "2026-12-13T18:37:00Z",
           "localizedDescription": "首个版本（build 11）。",
