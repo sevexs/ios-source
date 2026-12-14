@@ -76,11 +76,11 @@
       "name": "慧生活",
       "bundleIdentifier": "com.hobson.huilife",
       "developerName": "Sevexs",
-      "subtitle": "校园生活服务",
-      "localizedDescription": "慧生活是一款校园生活服务应用：可查看考试安排并一键加入日历，办理请销假、活动签到等。定位权限仅在你打开相关页面时调用一次。\n\n本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签。",
+      "subtitle": "饮水设备控制",
+      "localizedDescription": "慧生活用于控制饮水设备：在 App 内，或通过快捷指令、Siri 快速开始/停止接水（「用慧生活接水」「慧生活开始接水」「慧生活停水」），也支持 huilife:// 链接直达（可带 ?did=设备编号指定设备）。会自动记住上次接水的设备，快捷指令默认使用它；没有记录时使用设备列表第一台。\n\n本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签。",
       "iconURL": "https://sevexs.github.io/ios-source/icons/huilife.png",
-      "tintColor": "#2AAE67",
-      "category": "Education",
+      "tintColor": "#2F6BEE",
+      "category": "Utilities",
       "versions": [
         {
           "version": "1.2.7",
