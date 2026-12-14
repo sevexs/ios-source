@@ -83,6 +83,15 @@
       "category": "Utilities",
       "versions": [
         {
+          "version": "1.2.9",
+          "date": "2026-12-14T16:26:00Z",
+          "localizedDescription": "【优化】今日积分统计按账号分开\n· 今日获得、今日兑换改为每个账号单独记录，切换账号各自显示，不再串号\n· 新增「全部 N 个号合计」：积分卡底部与批量结果面板底部各显示一行\n· 兼容旧记录，覆盖升级不丢数据\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
+          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.2.9/HuiLife-1.2.9.ipa",
+          "size": 1391036,
+          "minOSVersion": "15.0",
+          "screenshots": []
+        },
+        {
           "version": "1.2.8",
           "date": "2026-12-14T15:20:00Z",
           "localizedDescription": "【修复】iOS 15 / 16.0–16.3 兼容问题\n· 修复旧系统打开 App 提示「校园数据没读上来」的问题\n· 修复旧系统登录时提示「没取到图形验证码」的问题\n· 版本 1.2.8（build 13），其余功能与 1.2.7 一致：快捷指令 / Siri 接水、多账号与排序、积分与饮水今日统计\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
