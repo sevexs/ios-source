@@ -85,7 +85,7 @@
         {
           "version": "1.2.7",
           "date": "2026-12-14T13:23:00Z",
-          "localizedDescription": "版本更新至 1.2.7（build 12）。",
+          "localizedDescription": "【新增】快捷指令 / Siri 控制接水\n· 快捷指令新增「开始接水」「停止接水」两个动作，不打开 App 直接执行\n· 支持 Siri 语音：「用慧生活接水」「慧生活开始接水」「慧生活停水」\n· 新增 huilife:// 链接：huilife://water/start、huilife://water/stop，可带 ?did=设备编号\n· 自动记住上次接水的设备，快捷指令默认用它；没有记录时用设备列表第一台\n· 用快捷指令接水后再打开 App，设备会同步显示「停止」\n\n【其他】\n· 修复少量界面细节，网页层升级至 1.2.7",
           "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.2.7/HuiLife-1.2.7.ipa",
           "size": 1389451,
           "minOSVersion": "15.0",
