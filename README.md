@@ -13,7 +13,7 @@
 | :--- | :--- | :--- | :--- |
 | PostBox | `com.simplycode.PostBox` | 越狱源浏览器 · deb 下载器 | 0.8.1 |
 | 航映 | `com.hangying.player` | 本地视频播放器 | 1.2.3 |
-| 慧生活 | `com.hobson.huilife` | 校园生活服务 | 1.2.6 |
+| 慧生活 | `com.hobson.huilife` | 校园生活服务 | 1.2.8 |
 
 ## 目录结构
 
