@@ -83,6 +83,15 @@
       "category": "Utilities",
       "versions": [
         {
+          "version": "1.3.0",
+          "date": "2026-12-17T01:00:00Z",
+          "localizedDescription": "【优化】任务间隔新增 5 秒与自动档\n· 新增「5 秒」档\n· 新增「自动」档：从 5 秒起，撞平台限流会自动放慢（5→15→30 秒）并等 60 秒重试一次\n· 覆盖升级保留账号与原有设置\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
+          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.3.0/HuiLife-1.3.0.ipa",
+          "size": 1391472,
+          "minOSVersion": "15.0",
+          "screenshots": []
+        },
+        {
           "version": "1.2.9",
           "date": "2026-12-14T16:26:00Z",
           "localizedDescription": "【优化】今日积分统计按账号分开\n· 今日获得、今日兑换改为每个账号单独记录，切换账号各自显示，不再串号\n· 新增「全部 N 个号合计」：积分卡底部与批量结果面板底部各显示一行\n· 兼容旧记录，覆盖升级不丢数据\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
