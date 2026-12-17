@@ -83,42 +83,6 @@
       "category": "Utilities",
       "versions": [
         {
-          "version": "1.3.3",
-          "date": "2026-12-17T17:37:20Z",
-          "localizedDescription": "【修复】版本过低问题（3.1.11）\n· 停用已失效的小程序 1,5 通道，所有请求固定走 App 通道 3.1.11\n· 积分任务 addScoreType 按官方 TaskType 传（观看视频=2）\n· 用响应 time 校准服务器时间（30 秒签名时间桶）\n· 修复 Siri / 快捷指令接水仍用 3.1.9 头且缺 BLAKE3 签名\n\n⚠️ 升级后请到「账号管理」退出旧账号并重新登录一次，以刷新登录凭据\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
-          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.3.3/HuiLife-1.3.3.ipa",
-          "size": 1403740,
-          "minOSVersion": "15.0",
-          "screenshots": []
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-12-17T17:15:00Z",
-          "localizedDescription": "【修复】平台最低版本抬到 3.1.11，客户端版本头 / UA 顶到 3.1.11\n· 3.1.10 协议仍被拒「版本过低」，沿用同一套 BLAKE3 签名升级版本标识\n· 覆盖升级保留账号与原有设置\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
-          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.3.2/HuiLife-1.3.2.ipa",
-          "size": 1395109,
-          "minOSVersion": "15.0",
-          "screenshots": []
-        },
-        {
-          "version": "1.3.1",
-          "date": "2026-12-17T16:55:00Z",
-          "localizedDescription": "【适配】慧生活 3.1.10 协议，修复「版本过低，请更新APP版本」\n· 登录 / 接水启停 / 积分上报改为 3.1.10 App 通道 + BLAKE3 签名\n· 登录统一走 App 通道（设备与积分同 token）\n· 覆盖升级保留账号与原有设置\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
-          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.3.1/HuiLife-1.3.1.ipa",
-          "size": 1395111,
-          "minOSVersion": "15.0",
-          "screenshots": []
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-17T01:00:00Z",
-          "localizedDescription": "【优化】任务间隔新增 5 秒与自动档\n· 新增「5 秒」档\n· 新增「自动」档：从 5 秒起，撞平台限流会自动放慢（5→15→30 秒）并等 60 秒重试一次\n· 覆盖升级保留账号与原有设置\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
-          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.3.0/HuiLife-1.3.0.ipa",
-          "size": 1391472,
-          "minOSVersion": "15.0",
-          "screenshots": []
-        },
-        {
           "version": "1.2.9",
           "date": "2026-12-14T16:26:00Z",
           "localizedDescription": "【优化】今日积分统计按账号分开\n· 今日获得、今日兑换改为每个账号单独记录，切换账号各自显示，不再串号\n· 新增「全部 N 个号合计」：积分卡底部与批量结果面板底部各显示一行\n· 兼容旧记录，覆盖升级不丢数据\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
