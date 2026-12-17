@@ -83,6 +83,15 @@
       "category": "Utilities",
       "versions": [
         {
+          "version": "1.3.2",
+          "date": "2026-12-17T17:15:00Z",
+          "localizedDescription": "【修复】平台最低版本抬到 3.1.11，客户端版本头 / UA 顶到 3.1.11\n· 3.1.10 协议仍被拒「版本过低」，沿用同一套 BLAKE3 签名升级版本标识\n· 覆盖升级保留账号与原有设置\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
+          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.3.2/HuiLife-1.3.2.ipa",
+          "size": 1395109,
+          "minOSVersion": "15.0",
+          "screenshots": []
+        },
+        {
           "version": "1.3.1",
           "date": "2026-12-17T16:55:00Z",
           "localizedDescription": "【适配】慧生活 3.1.10 协议，修复「版本过低，请更新APP版本」\n· 登录 / 接水启停 / 积分上报改为 3.1.10 App 通道 + BLAKE3 签名\n· 登录统一走 App 通道（设备与积分同 token）\n· 覆盖升级保留账号与原有设置\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
