@@ -83,6 +83,15 @@
       "category": "Utilities",
       "versions": [
         {
+          "version": "1.3.1",
+          "date": "2026-12-17T16:55:00Z",
+          "localizedDescription": "【适配】慧生活 3.1.10 协议，修复「版本过低，请更新APP版本」\n· 登录 / 接水启停 / 积分上报改为 3.1.10 App 通道 + BLAKE3 签名\n· 登录统一走 App 通道（设备与积分同 token）\n· 覆盖升级保留账号与原有设置\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
+          "downloadURL": "https://github.com/sevexs/ios-source/releases/download/v1.3.1/HuiLife-1.3.1.ipa",
+          "size": 1395111,
+          "minOSVersion": "15.0",
+          "screenshots": []
+        },
+        {
           "version": "1.3.0",
           "date": "2026-12-17T01:00:00Z",
           "localizedDescription": "【优化】任务间隔新增 5 秒与自动档\n· 新增「5 秒」档\n· 新增「自动」档：从 5 秒起，撞平台限流会自动放慢（5→15→30 秒）并等 60 秒重试一次\n· 覆盖升级保留账号与原有设置\n\n· 本包为未签名 ipa，安装时需使用你自己的 Apple ID 证书重签",
